@@ -1,0 +1,1 @@
+To set the document root you will most likely need to go into: /etc/apache2/
